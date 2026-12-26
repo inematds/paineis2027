@@ -35,7 +35,7 @@ Read the repository https://github.com/inematds/paineis2027 (the whole README). 
 
 ## How much it costs
 
-Free: the guide, the kit and the panels. There is no usage charge, because the screens do not call any AI or API. Claude Code and Codex still use up your plan's limit when they work, as usual.
+Free: the guide, the kit and the panels. There is no usage charge, because the screens do not call any AI or API. Claude Code and Codex still count toward your plan's usage limit when they work, as usual.
 
 ## What's in the kit
 
@@ -81,7 +81,7 @@ The page opens each panel in a new tab. All three refuse to be displayed inside 
 
 ## Security
 
-The demo serves only your own computer and refuses changes; the browser only keeps screen preferences. To stop it, press Ctrl+C in the terminal that started it: closing the tab is not enough. With the real panels, the care required grows with the power of each one: in Jarvis, whoever gets in can see; in Central, they can change the rules; in Mosaico, they control the computer. Never leave Mosaico on the open internet.
+The demo is accessible only from your own computer and refuses changes; the browser only keeps screen preferences. To stop it, press Ctrl+C in the terminal that started it: closing the tab is not enough. With the real panels, the care required grows with the power of each one: in Jarvis, whoever gets in can see; in Central, they can change the rules; in Mosaico, they control the computer. Never leave Mosaico on the open internet.
 
 ## License
 

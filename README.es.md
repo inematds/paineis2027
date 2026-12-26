@@ -81,7 +81,7 @@ La página abre cada panel en una pestaña nueva. Los tres se niegan a aparecer 
 
 ## Seguridad
 
-La demostración solo atiende en la propia computadora y rechaza cambios; el navegador solo guarda preferencias de pantalla. Para detenerla, Ctrl+C en la terminal que la inició: cerrar la pestaña no basta. En los paneles reales, el cuidado aumenta con el poder de cada uno: en Jarvis, quien entra ve; en Central, cambia las reglas; en Mosaico, controla la computadora. Nunca dejes Mosaico abierto a internet.
+La demostración solo es accesible desde tu propia computadora y rechaza cambios; el navegador solo guarda preferencias de pantalla. Para detenerla, Ctrl+C en la terminal que la inició: cerrar la pestaña no basta. En los paneles reales, el cuidado aumenta con el poder de cada uno: en Jarvis, quien entra ve; en Central, cambia las reglas; en Mosaico, controla la computadora. Nunca dejes Mosaico abierto a internet.
 
 ## Licencia
 
