@@ -1,0 +1,10 @@
+{
+  "name": "paineis2027",
+  "version": "1.0.0",
+  "description": "Jarvis, Central e Mosaico lado a lado: demonstração com dados inventados e comparação.",
+  "type": "module",
+  "license": "MIT",
+  "private": true,
+  "scripts": { "preparar": "./paineis.sh preparar", "demo": "./paineis.sh demo", "test": "node --test testes/*.test.mjs" },
+  "engines": { "node": ">=20" }
+}
