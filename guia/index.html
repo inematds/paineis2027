@@ -497,6 +497,8 @@ body{--cor:var(--amb-t);--corf:var(--fill)}
 .q-img{margin-bottom:14px}.q-img img{aspect-ratio:3/2}
 #importantes .questao{margin-top:34px;padding-top:30px}
 #comparar{scroll-margin-top:90px}
+.so-real{margin:0 0 14px;padding:12px 16px;border-left:3px solid var(--amb);background:var(--card);border-radius:0 10px 10px 0;font-size:1rem}
+@media(min-width:900px){#passos .passos{grid-template-columns:repeat(3,1fr)}}
 </style>
 </head>
 <body>
@@ -517,14 +519,14 @@ body{--cor:var(--amb-t);--corf:var(--fill)}
 <div class="h-top">
 <h1>
 <span class="marcao"><span class="nm">3 Painéis</span> <span class="esp">Jarvis, Central e Mosaico</span></span><span class="vh">: </span>
-<span class="manchete"><span class="l">O Jarvis avisa você.</span> <span class="l">A Central muda as regras.</span> <span class="l">O Mosaico responde.</span></span>
+<span class="manchete"><span class="l">Qual IA parou?</span> <span class="l">O que deu errado?</span> <span class="l">Abra o painel certo.</span></span>
 </h1>
-<p class="lead">Suas IAs trabalham no computador, e você abre janela por janela para saber o que houve. Aqui você vê três painéis lado a lado, descobre qual responde a cada pergunta e testa todos com dados inventados antes de instalar.</p>
+<p class="lead">Suas IAs trabalham no computador, e você abre janela por janela para saber o que houve. O Jarvis avisa quando algo falha, a Central muda as regras e o Mosaico deixa você responder. Compare os três e teste com dados inventados antes de instalar.</p>
 </div>
 <figure class="f2"><img alt="Banner dos 3 Painéis: três placas de vidro com um anel azul, barras verdes e uma grade com um quadro amarelo" height="788" src="assets/banner.jpg" width="1400"/></figure>
 <div class="h-bot">
 <div class="cta">
-<a class="btn" href="#comecar">Copiar o pedido e começar</a>
+<a class="btn" href="#comecar">Ir para o pedido e começar</a>
 <a class="btn ghost" href="#comparar">Comparar os três</a>
 </div>
 <ul class="fatos">
@@ -577,7 +579,7 @@ body{--cor:var(--amb-t);--corf:var(--fill)}
 <article class="passo">
 <header><span class="n">2</span><h3>Você abre os três</h3></header>
 <div class="quem"><span class="tag prog">O programa</span><p>Mostra uma página de entrada com um botão para cada painel, só no seu computador.</p></div>
-<p class="porque"><span>Por quê</span> Clicar nas telas ensina mais do que ler sobre elas. Nada do que você apertar é gravado.</p>
+<p class="porque"><span>Por quê</span> Clicar nas telas ensina mais do que ler sobre elas. Nada do que você apertar muda o seu computador.</p>
 <a class="ir" href="#parte-1">Conhecer o primeiro painel</a></article>
 <article class="passo">
 <header><span class="n">3</span><h3>Você escolhe e instala</h3></header>
@@ -612,12 +614,12 @@ body{--cor:var(--amb-t);--corf:var(--fill)}
 <div class="faca-cab"><p class="kicker">Como fazer</p>
 <h4 class="faca-t">Descubra em um minuto o que falhou</h4></div>
 <ol class="faz">
-<li><div><h5>Você faz</h5><p>Aperta a tecla 3, O que espera.</p></div><div><h5>Aparece</h5><p>A lista <code>Esperando você</code>, com as falhas em vermelho e os avisos em amarelo.</p></div><div><h5>Se der errado</h5><p>Lista vazia? Nada pede a sua atenção agora.</p></div></li>
+<li><div><h5>Você faz</h5><p>Olha a lista <code>Esperando você</code>, que já está na tela. A tecla 3 pede um resumo dela.</p></div><div><h5>Aparece</h5><p>As falhas em vermelho e os avisos em amarelo. O resumo sai em texto e, com a voz ligada, em som.</p></div><div><h5>Se der errado</h5><p>Lista vazia? Nada pede a sua atenção agora.</p></div></li>
 <li><div><h5>Você faz</h5><p>Liga o botão Voz e deixa a página aberta.</p></div><div><h5>Aparece</h5><p>O navegador lê só os alertas que surgirem depois.</p></div><div><h5>Se der errado</h5><p>Sem som? Clique uma vez na página: o navegador costuma pedir esse toque.</p></div></li>
 </ol>
 <div class="quiz"><h4>Confira se ficou claro</h4>
-<p>Dora marcou Feito num site fora do ar, mas não consertou o site. O que ela fez de verdade?</p>
-<div class="ops"><button type="button" data-q="O botão não conserta nada: ele só arruma a lista naquele navegador.">Consertou o site</button><button type="button" data-q="ok|Certo. Visto, Depois e Feito só organizam a lista. O conserto é por sua conta.">Só tirou o aviso da lista</button><button type="button" data-q="O Jarvis não desliga serviço nenhum por esse botão.">Desligou o site</button></div>
+<p>O Jarvis avisa que o site da Dora saiu do ar. Ela clica em Feito. O que acontece?</p>
+<div class="ops"><button type="button" data-q="O botão não conserta nada: ele só arruma a lista naquele navegador.">O Jarvis tenta religar o site</button><button type="button" data-q="ok|Certo. Visto, Depois e Feito só organizam a lista. O conserto é por sua conta.">O aviso sai da lista dela</button><button type="button" data-q="Esse é o botão Depois. O Feito só volta se o problema sumir e aparecer de novo.">O aviso volta em 3 horas</button></div>
 <p class="dito" aria-live="polite"></p></div>
 <div class="fundo"><h4>Mais fundo</h4>
 <details><summary>Qual Jarvis eu instalo?</summary><p>O <a href="https://inematds.github.io/painel-agentes/guia/" target="_blank" rel="noopener">painel-agentes</a>, que funciona sozinho em qualquer computador com Linux. O Jarvis que o INEMA usa no dia a dia nasceu do mesmo desenho e fica dentro do robô <a href="https://github.com/inematds/openpcbotv3" target="_blank" rel="noopener">openpcbotv3</a>, com alguns quadros a mais, como o de temperatura.</p></details>
@@ -645,6 +647,7 @@ body{--cor:var(--amb-t);--corf:var(--fill)}
 </div>
 <div class="faca-cab"><p class="kicker">Como fazer</p>
 <h4 class="faca-t">Troque de conta antes de o limite acabar</h4></div>
+<p class="so-real">Na demonstração dá para montar o rascunho e ver o antes e depois. Aplicar só funciona na Central de verdade.</p>
 <ol class="faz">
 <li><div><h5>Você faz</h5><p>Abre Contas e vê quanto cada uma já usou na semana.</p></div><div><h5>Aparece</h5><p>Uma barra por conta e o botão <code>Usar esta conta</code> nas que estão guardadas.</p></div><div><h5>Se der errado</h5><p>Sem leitura? Aquela conta não foi usada há algum tempo nesse computador.</p></div></li>
 <li><div><h5>Você faz</h5><p>Abre Limites de uso e escolhe quando avisar e quando trocar.</p></div><div><h5>Aparece</h5><p>A troca automática, ligada ou desligada, com os dois números.</p></div><div><h5>Se der errado</h5><p>Nada muda antes de você aplicar o rascunho.</p></div></li>
@@ -664,7 +667,7 @@ body{--cor:var(--amb-t);--corf:var(--fill)}
 <article class="parte" id="parte-3" aria-labelledby="p3h">
 <div class="p-topo"><div>
 <h3 class="p-tit" id="p3h">Mosaico: qual terminal espera por mim?</h3>
-<p class="resposta">O Mosaico mostra todos os terminais ao vivo, cada um num cartão. <b>Quem fez uma pergunta sobe para o topo, em amarelo.</b> Um clique abre o terminal, e você responde ali mesmo, no computador ou no celular.</p>
+<p class="resposta">O Mosaico mostra os terminais ao vivo, cada um num cartão. <b>O Claude Code que fez uma pergunta sobe para o topo, em amarelo.</b> Nos terminais abertos pelo Mosaico, um clique abre e você responde ali mesmo. As abas comuns do Ubuntu aparecem só para olhar.</p>
 </div><figure class="tela g"><a href="assets/parte-3.jpg" target="_blank" rel="noopener"><img alt="Tela do Mosaico: três cartões amarelos em Esperando você e quatro cartões em Trabalhando" height="788" loading="lazy" src="assets/parte-3.jpg" width="1400"></a><figcaption>Clique para ver em tamanho grande</figcaption></figure></div>
 <div class="mais-telas"><figure class="tela"><a href="assets/mosaico-aberto.jpg" target="_blank" rel="noopener"><img alt="Um terminal aberto no Mosaico, com a pergunta em amarelo e a resposta digitada" height="788" loading="lazy" src="assets/mosaico-aberto.jpg" width="1400"></a><figcaption><b>Terminal aberto:</b> a pergunta e a sua resposta</figcaption></figure><figure class="tela"><a href="assets/mosaico-celular.jpg" target="_blank" rel="noopener"><img alt="Mosaico no tamanho de celular, com um cartão amarelo" height="788" loading="lazy" src="assets/mosaico-celular.jpg" width="1400"></a><figcaption><b>No celular:</b> os mesmos cartões, um embaixo do outro</figcaption></figure></div>
 <div class="lab">
@@ -676,12 +679,13 @@ body{--cor:var(--amb-t);--corf:var(--fill)}
 <div aria-live="polite">
 <div class="cx" data-caso="novo+ver"><h5>Aparece ao vivo, com cores</h5><p>E continua trabalhando com a página fechada.</p></div>
 <div class="cx" data-caso="novo+digitar"><h5>Você digita no navegador</h5><p>No celular, ele ganha botões para Esc, Enter e setas.</p></div>
-<div class="cx" data-caso="aba+ver"><h5>Aparece, só para olhar</h5><p>Vale para as abas do GNOME Terminal, o terminal comum do Ubuntu.</p></div>
+<div class="cx" data-caso="aba+ver"><h5>Aparece, só para olhar</h5><p>Vale para o GNOME Terminal, o terminal comum do Ubuntu. Abas de outros programas não aparecem.</p></div>
 <div class="cx" data-caso="aba+digitar"><h5>Traga para o Mosaico antes</h5><p>O botão Trazer para cá passa uma conversa do Claude com o histórico.</p></div>
 </div>
 </div>
 <div class="faca-cab"><p class="kicker">Como fazer</p>
 <h4 class="faca-t">Responda quem parou sem caçar janela</h4></div>
+<p class="so-real">Na demonstração você vê as telas e abre os cartões. Enviar a resposta só funciona no Mosaico de verdade.</p>
 <ol class="faz">
 <li><div><h5>Você faz</h5><p>Abre o Mosaico e olha o grupo <code>Esperando você</code>.</p></div><div><h5>Aparece</h5><p>A pergunta escrita no cartão, sem precisar abrir.</p></div><div><h5>Se der errado</h5><p>Um cartão em <code>Parado</code> pode ter perguntado de outro jeito. Abra e leia.</p></div></li>
 <li><div><h5>Você faz</h5><p>Clica no cartão, digita a resposta e aperta Enter.</p></div><div><h5>Aparece</h5><p>A IA volta a trabalhar e o cartão muda de grupo.</p></div><div><h5>Se der errado</h5><p>Não decide agora? Use <code>Ver depois</code>.</p></div></li>
@@ -691,7 +695,7 @@ body{--cor:var(--amb-t);--corf:var(--fill)}
 <div class="ops"><button type="button" data-q="A Central mostra que há uma pergunta, mas não é lá que se responde ao terminal.">Central</button><button type="button" data-q="O Jarvis avisa. Digitar pela tela dele vem desligado.">Jarvis</button><button type="button" data-q="ok|Certo. O Mosaico foi feito para abrir o terminal e responder.">Mosaico</button></div>
 <p class="dito" aria-live="polite"></p></div>
 <div class="fundo"><h4>Mais fundo</h4>
-<details><summary>Funciona com o Codex?</summary><p>O terminal do Codex aparece e funciona. O aviso Esperando você é só do Claude Code.</p></details>
+<details><summary>Funciona com o Codex?</summary><p>O terminal do Codex aparece e funciona, mas o aviso Esperando você é só do Claude Code. Para saber se o Codex parou, abra o cartão dele.</p></details>
 <details><summary>Onde está o guia completo?</summary><p>No <a href="https://inematds.github.io/mosaico-terminais/guia/" target="_blank" rel="noopener">guia do Mosaico</a>, com instalação, segurança e como recuperar o que caiu depois de um reinício.</p></details>
 </div>
 <p class="analogia"><b>Como no dia a dia:</b> o painel de senhas do banco. Você olha uma vez e sabe quem foi chamado.</p>
@@ -702,7 +706,7 @@ body{--cor:var(--amb-t);--corf:var(--fill)}
 <div class="tabela-wrap"><table class="tabela empilha"><thead><tr><th>Painel</th><th>Pergunta que responde</th><th>O que você muda nele</th><th>Quando abrir</th><th>Atualiza</th><th>Instala sozinho?</th></tr></thead><tbody>
 <tr><th>1 · Jarvis</th><td data-c="Pergunta que responde">Está tudo bem?</td><td data-c="O que você muda nele">só a lista de avisos; digitar em terminal vem desligado</td><td data-c="Quando abrir">o dia todo, num monitor</td><td data-c="Atualiza">a cada 15 segundos</td><td data-c="Instala sozinho?">sim, pelo <a href="https://github.com/inematds/painel-agentes" target="_blank" rel="noopener">painel-agentes</a></td></tr>
 <tr><th>2 · Central</th><td data-c="Pergunta que responde">O que está valendo?</td><td data-c="O que você muda nele">conta, IA de cada etapa, limites e vagas de trabalho</td><td data-c="Quando abrir">para decidir ou rever o dia</td><td data-c="Atualiza">a cada 1 minuto, ajustável</td><td data-c="Instala sozinho?">não, faz parte do <a href="https://github.com/inematds/openpcbotv3" target="_blank" rel="noopener">openpcbotv3</a></td></tr>
-<tr><th>3 · Mosaico</th><td data-c="Pergunta que responde">Quem espera por mim?</td><td data-c="O que você muda nele">tudo o que um terminal permite</td><td data-c="Quando abrir">enquanto trabalha com várias IAs</td><td data-c="Atualiza">a cada 2,5 segundos</td><td data-c="Instala sozinho?">sim, pelo <a href="https://github.com/inematds/mosaico-terminais" target="_blank" rel="noopener">mosaico-terminais</a></td></tr>
+<tr><th>3 · Mosaico</th><td data-c="Pergunta que responde">Quem espera por mim? (aviso só do Claude Code)</td><td data-c="O que você muda nele">o que você digitar nos terminais abertos por ele</td><td data-c="Quando abrir">enquanto trabalha com várias IAs</td><td data-c="Atualiza">a cada 2,5 segundos</td><td data-c="Instala sozinho?">sim, pelo <a href="https://github.com/inematds/mosaico-terminais" target="_blank" rel="noopener">mosaico-terminais</a></td></tr>
 </tbody></table></div></div>
 </div></section>
 
@@ -756,7 +760,7 @@ body{--cor:var(--amb-t);--corf:var(--fill)}
 <h3>Você precisa de</h3>
 <ul class="lista sim">
 <li><div><strong>Um computador com Linux.</strong><span>A demonstração foi testada no Linux, no navegador Chromium.</span></div></li>
-<li><div><strong>Dois programas grátis: Git e Node.</strong><span>O Git baixa os projetos, e o Node abre as páginas. A sua IA confere se faltam.</span></div></li>
+<li><div><strong>Programas grátis: Git, Node e npm.</strong><span>O Git baixa os projetos, o Node abre as páginas e o npm, que costuma vir com o Node, busca as peças. A sua IA confere se faltam.</span></div></li>
 <li><div><strong>Claude Code ou Codex, para o jeito fácil.</strong><span>O que roda no seu computador, não o chat do site.</span></div></li>
 </ul>
 </div>
@@ -789,7 +793,7 @@ body{--cor:var(--amb-t);--corf:var(--fill)}
 <ul class="lista sim">
 <li><div><strong>Este guia com a comparação</strong><span>em português, inglês e espanhol.</span></div></li>
 <li><div><strong>Os dados de exemplo</strong><span>a padaria inventada, para você mudar à vontade.</span></div></li>
-<li><div><strong>Testes</strong><span>conferem se as telas abrem e se a demonstração recusa gravar.</span></div></li>
+<li><div><strong>Testes</strong><span>conferem se as telas abrem e se a demonstração recusa trocas.</span></div></li>
 </ul>
 </div>
 </div>
@@ -811,7 +815,7 @@ body{--cor:var(--amb-t);--corf:var(--fill)}
 </div>
 <pre id="pedidoTxt">Leia o repositório https://github.com/inematds/paineis2027 (o README inteiro). Me explique em linguagem simples para que serve cada um dos três painéis: Jarvis, Central e Mosaico. Não baixe nem instale nada antes do meu sim.
 
-Com o meu sim: confira se este computador é Linux e se tem Git e Node 20 ou mais novo. Se precisar da minha senha para instalar algum programa, me mostre o comando e espere eu rodar. Baixe o kit numa pasta minha, prepare a demonstração, rode os testes e me mostre o resultado. Depois abra a demonstração e me diga o endereço. Lembre que os dados são inventados e que nada é gravado.
+Com o meu sim: confira se este computador é Linux e se tem Git, Node 20 ou mais novo e npm. Se precisar da minha senha para instalar algum programa, me mostre o comando e espere eu rodar. Baixe o kit numa pasta minha, prepare a demonstração, rode os testes e me mostre o resultado. Depois abra a demonstração e me diga o endereço. Lembre que os dados são inventados, que trocas e respostas só funcionam nos painéis de verdade, e me diga como encerrar a demonstração.
 
 Quando eu tiver olhado, me pergunte como é o meu dia: quantas IAs deixo trabalhando, se tenho tarefas que rodam sozinhas e quantas contas uso. Com as respostas, recomende um painel só e diga por quê. Se eu aceitar, siga o README do projeto original daquele painel para instalar, explicando antes quem vai poder ver ou mexer no meu computador. Se a escolha for a Central, me avise que ela faz parte do openpcbotv3 e diga o que falta antes de começar. Não publique nenhum painel na internet.</pre>
 </div>
@@ -848,9 +852,9 @@ Quando eu tiver olhado, me pergunte como é o meu dia: quantas IAs deixo trabalh
 <div class="faq">
 <details><summary>Posso usar os três ao mesmo tempo?</summary><p>Pode. Cada um roda separado, no próprio endereço. É assim que o INEMA usa: Jarvis para olhar, Central para decidir e Mosaico para responder.</p></details>
 <details><summary>Funciona no Windows ou no Mac?</summary><p>Os painéis leem um computador com Linux. De outro aparelho, você pode abrir a página pelo navegador depois de configurar o acesso, como explica o guia de cada painel.</p></details>
-<details><summary>A demonstração mexe em alguma coisa minha?</summary><p>Ela baixa os três projetos para a pasta do kit e abre páginas que só o seu computador alcança. As telas usam dados inventados e recusam qualquer gravação.</p></details>
+<details><summary>A demonstração mexe em alguma coisa minha?</summary><p>Ela baixa os três projetos para a pasta do kit e abre páginas que só o seu computador alcança. As telas usam dados inventados e não alteram projeto, conta nem terminal. O navegador só lembra escolhas de tela, como tamanho dos cartões e avisos marcados.</p></details>
 <details><summary>Por que a Central não tem um kit só dela?</summary><p>Ela nasceu dentro do openpcbotv3 e lê a configuração dele. Separar exigiria refazer essa leitura para outros computadores.</p></details>
-<details><summary>Como apago tudo?</summary><p>Feche a demonstração e apague a pasta do kit. Os projetos baixados ficam dentro dela.</p></details>
+<details><summary>Como apago tudo?</summary><p>Encerre a demonstração, apertando Ctrl e C na janela onde ela roda, ou peça à sua IA. Depois apague a pasta do kit. Fechar só a aba do navegador não encerra. Os projetos baixados ficam dentro dela.</p></details>
 </div>
 </div></div></section>
 

@@ -20,7 +20,7 @@ Os painéis não são copiados para cá: cada um continua no projeto original.
 |---|---|---|---|---|
 | **Jarvis** | Está tudo bem? | só a lista de avisos; digitar em terminal vem desligado | 15 s | [painel-agentes](https://github.com/inematds/painel-agentes) · [guia](https://inematds.github.io/painel-agentes/guia/) |
 | **Central** | O que está valendo? | conta, IA de cada etapa, limites e vagas de trabalho | 1 min, ajustável | [openpcbotv3](https://github.com/inematds/openpcbotv3), em [`src/painel/tela/central.html`](https://github.com/inematds/openpcbotv3/blob/main/src/painel/tela/central.html) |
-| **Mosaico** | Quem espera por mim? | tudo o que um terminal permite | 2,5 s | [mosaico-terminais](https://github.com/inematds/mosaico-terminais) · [guia](https://inematds.github.io/mosaico-terminais/guia/) |
+| **Mosaico** | Quem espera por mim? (aviso só do Claude Code) | o que você digitar nos terminais abertos por ele | 2,5 s | [mosaico-terminais](https://github.com/inematds/mosaico-terminais) · [guia](https://inematds.github.io/mosaico-terminais/guia/) |
 
 - **A Central não é um kit avulso.** Ela é uma tela do openpcbotv3 e lê a configuração dele. Aqui ela abre só em demonstração.
 - **O Jarvis tem duas casas.** O painel-agentes se instala sozinho. O openpcbotv3 tem uma versão com alguns quadros a mais, como o de temperatura.
@@ -45,7 +45,7 @@ Este kit serve para ver, comparar e escolher o painel das suas IAs. Para isso, v
 - **Os três painéis em demonstração** (`paineis.sh demo`): baixados dos projetos originais, com dados inventados.
 - **Atalho para os seus painéis** (`paineis.json`, opcional): a página de entrada mostra se cada um está no ar e abre.
 - **Dados de exemplo** (`demo/dados-central.mjs`, `demo/dados-mosaico.mjs`): a padaria inventada.
-- **Testes** (`testes/`): conferem se as telas abrem e se a demonstração recusa gravar.
+- **Testes** (`testes/`): conferem se as telas abrem e se a demonstração recusa trocas.
 - **Guia com a comparação** (`guia/`): em português, inglês e espanhol.
 
 ---
@@ -81,7 +81,7 @@ A página abre cada painel numa aba nova. Os três recusam aparecer dentro de ou
 
 ## Segurança
 
-A demonstração atende só no próprio computador e recusa gravação. Nos painéis de verdade, o cuidado cresce com o poder de cada um: no Jarvis, quem entra vê; na Central, muda as regras; no Mosaico, comanda o computador. Nunca deixe o Mosaico na internet aberta.
+A demonstração atende só no próprio computador e recusa trocas; o navegador guarda apenas preferências de tela. Para encerrar, Ctrl+C no terminal que a iniciou: fechar a aba não basta. Nos painéis de verdade, o cuidado cresce com o poder de cada um: no Jarvis, quem entra vê; na Central, muda as regras; no Mosaico, comanda o computador. Nunca deixe o Mosaico na internet aberta.
 
 ## Licença
 
