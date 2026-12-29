@@ -12,6 +12,8 @@ Este proyecto reúne en una página los tres paneles de INEMA para seguir las IA
 
 Guía completa, con las pantallas y la comparación: **https://inematds.github.io/paineis2027/guia/es/**
 
+🎬 Video: [3 paneles gratis para no perder de vista a tus IA](https://www.youtube.com/watch?v=yZOvIgeKnpY) (3 min 36 s, en portugués)
+
 ## Los tres paneles y dónde vive cada uno
 
 Los paneles no se copian aquí: cada uno sigue en su proyecto original.

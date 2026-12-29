@@ -12,6 +12,8 @@ This project brings together on one page the three INEMA panels for keeping trac
 
 Full guide, with the screens and the comparison: **https://inematds.github.io/paineis2027/guia/en/**
 
+🎬 Video: [3 free panels so you never lose sight of your AIs](https://www.youtube.com/watch?v=yZOvIgeKnpY) (3 min 36 s, in Portuguese)
+
 ## The three panels and where each one lives
 
 The panels are not copied here: each one stays in its original project.

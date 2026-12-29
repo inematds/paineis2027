@@ -12,6 +12,8 @@ Este projeto junta numa página os três painéis do INEMA para acompanhar IAs q
 
 Guia completo, com as telas e a comparação: **https://inematds.github.io/paineis2027/guia/**
 
+🎬 Vídeo: [3 Painéis grátis para você não perder as suas IAs de vista](https://www.youtube.com/watch?v=yZOvIgeKnpY) (3 min 36 s)
+
 ## Os três painéis e onde cada um mora
 
 Os painéis não são copiados para cá: cada um continua no projeto original.
